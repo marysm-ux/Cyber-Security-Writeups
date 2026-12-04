@@ -8,3 +8,6 @@ To understand the fundamentals of defensive security.
 *   In the FakeBank lab, I found hidden pages that were not linked on the website by guessing page names with an automated tool (gobuster).
 *   I then attacked the admin login with a brute-force tool, which shows why weak passwords and PINs are dangerous.
 *   Lesson: attackers use automated tools to try thousands of guesses fast, so systems need strong passwords, hidden pages must be protected, and logins should limit failed attempts.
+
+*   
+Completion Screenshot
