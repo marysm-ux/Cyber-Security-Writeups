@@ -10,4 +10,5 @@ To understand the fundamentals of defensive security.
 *   Lesson: attackers use automated tools to try thousands of guesses fast, so systems need strong passwords, hidden pages must be protected, and logins should limit failed attempts.
 
 *   
-Completion Screenshot
+Completion Screenshot=
+https://github.com/marysm-ux/Cyber-Security-Writeups/blob/main/Screenshot%20(782).png
