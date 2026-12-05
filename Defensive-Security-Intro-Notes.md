@@ -10,4 +10,6 @@ To understand the fundamentals of defensive security (Blue Team) and investigate
 *   **DFIR:** Digital Forensics and Incident Response (DFIR) means collecting evidence, finding what the attacker did, and recovering safely.
 *   **Conclusion:** Good defence needs monitoring, quick response and clear reporting, not just tools.
 
-## 📸 Proof of Completion
+## 📸 Proof of Completion=
+
+https://github.com/marysm-ux/Cyber-Security-Writeups/blob/main/Screenshot%20(790).png
