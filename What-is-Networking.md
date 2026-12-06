@@ -10,4 +10,4 @@ To begin learning the fundamentals of computer networking in a bite-sized, inter
 *   **Ping (ICMP):** The ping command uses ICMP to check if a device is reachable and how fast it responds. It is one of the first tools used when troubleshooting a network.
 
 ## 📸 Proof of Completion
-*(We will add the image link here)*
+https://github.com/marysm-ux/Cyber-Security-Writeups/blob/main/images/Screenshot%20(812).png
