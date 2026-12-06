@@ -11,3 +11,5 @@ To begin learning the fundamentals of computer networking in a bite-sized, inter
 
 ## 📸 Proof of Completion
 https://github.com/marysm-ux/Cyber-Security-Writeups/blob/main/images/Screenshot%20(812).png
+
+https://github.com/marysm-ux/Cyber-Security-Writeups/blob/main/images/Screenshot%20(812).png
