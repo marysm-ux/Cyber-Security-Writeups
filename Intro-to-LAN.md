@@ -11,4 +11,5 @@ Learn about some of the technologies and designs that power private networks.
 *   **Protocols:** ARP finds the MAC address that belongs to an IP address, and DHCP automatically gives devices their IP addresses.
 
 ## 📸 Proof of Completion
-*(We will add the image link here in Step 3)*
+
+https://github.com/marysm-ux/Cyber-Security-Writeups/blob/main/images/intro-to-lan.png
