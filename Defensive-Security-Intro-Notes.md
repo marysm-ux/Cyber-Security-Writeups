@@ -13,3 +13,5 @@ To understand the fundamentals of defensive security (Blue Team) and investigate
 ## 📸 Proof of Completion=
 
 https://github.com/marysm-ux/Cyber-Security-Writeups/blob/main/Screenshot%20(790).png
+
+https://github.com/marysm-ux/Cyber-Security-Writeups/blob/main/images/Defensive%20Security%20Intro.png
