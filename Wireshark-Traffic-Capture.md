@@ -26,3 +26,4 @@ https://github.com/marysm-ux/Cyber-Security-Writeups/blob/main/images/wireshark-
 
 ### 4. ICMP Packet Details
 
+https://github.com/marysm-ux/Cyber-Security-Writeups/blob/main/images/wireshark-icmp-details%202026-12-11%2007-00-47.png
