@@ -13,7 +13,7 @@ To install Wireshark and practically capture, filter, and analyze local network 
 
 ### 1. DNS Query Capture
 
-
+https://github.com/marysm-ux/Cyber-Security-Writeups/blob/main/images/wireshark-dns%202026-12-11%2007-05-40.png
 
 ### 2. DNS Filter Results
 
