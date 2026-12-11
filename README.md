@@ -2,12 +2,13 @@
 
 Welcome to my hands-on labs, walkthroughs, and foundational security notes.
 
-## 🛡️ Completed Rooms
+## 🛡️ Completed Rooms & Labs
 
 *   [Offensive Security Intro](./Offensive-Security-Intro.md)
 *   [Defensive Security Intro](./Defensive-Security-Intro-Notes.md)
 *   [What is Networking?](./What-is-Networking.md)
 *   [Intro to LAN](./Intro-to-LAN.md)
+*   [Wireshark Traffic Capture Lab](./Wireshark-Traffic-Capture.md)
 
 ## 📚 Concept Notes
 
