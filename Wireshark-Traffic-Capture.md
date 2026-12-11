@@ -22,7 +22,7 @@ https://github.com/marysm-ux/Cyber-Security-Writeups/blob/main/images/wireshark-
 
 ### 3. ICMP Filter Results
 
-
+https://github.com/marysm-ux/Cyber-Security-Writeups/blob/main/images/wireshark-icmp%202026-12-11%2007-00-59.png
 
 ### 4. ICMP Packet Details
 
