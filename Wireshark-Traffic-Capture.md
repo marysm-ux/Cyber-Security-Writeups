@@ -12,13 +12,17 @@ To install Wireshark and practically capture, filter, and analyze local network 
 ## 📸 Proof of Completion
 
 ### 1. DNS Query Capture
-![Wireshark DNS Capture](images/wireshark-dns-1.png)
+
+
 
 ### 2. DNS Filter Results
-![DNS Filter](images/wireshark-dns-2.png)
+
+https://github.com/marysm-ux/Cyber-Security-Writeups/blob/main/images/wireshark-dns%20%202026-12-11%2007-05-58.png
+
 
 ### 3. ICMP Filter Results
-![ICMP Filter](images/wireshark-icmp.png)
+
+
 
 ### 4. ICMP Packet Details
-![ICMP Details](images/wireshark-icmp-details.png)
+
