@@ -19,4 +19,5 @@ To understand the differences between Transmission Control Protocol (TCP) and Us
 | **Use Cases** | Web, Email, File Transfer | Video streaming, Gaming, DNS |
 
 ## 🖼️ Diagram
-*(If you have a diagram image, upload it to your `images` folder and link it here using: `![TCP vs UDP](images/your-diagram-name.png)`)*
+
+https://github.com/marysm-ux/Cyber-Security-Writeups/blob/main/images/tcp-vs-udp-communications.png
