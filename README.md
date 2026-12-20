@@ -14,3 +14,5 @@ Welcome to my hands-on labs, walkthroughs, and foundational security notes.
 
 *   [The OSI Model](./OSI-Model-Notes.md)
 *   [Network Commands & Common Ports](./network-commands-and-ports.md)
+*   [TCP vs. UDP](./tcp-vs-udp.md)
+*   [Linux Command Line Basics](./linux-basics.md)
