@@ -1,0 +1,24 @@
+# Linux Command Line Basics
+
+## 🎯 Objective
+To learn fundamental Linux command line navigation, file manipulation, and permission management, which are essential for cybersecurity and server administration.
+
+## 💻 Core Commands
+*   **`pwd`**: Prints the current working directory, showing your exact location in the filesystem.
+*   **`ls`**: Lists all files and directories inside the current location.
+*   **`cd`**: Changes the current directory to move into another folder.
+*   **`mkdir`**: Creates a new, empty directory.
+*   **`touch`**: Creates a new, empty file (or updates the timestamp of an existing file).
+*   **`cat`**: Displays the full contents of a file in the terminal.
+*   **`cp`**: Copies a file or directory to a new location.
+*   **`mv`**: Moves or renames a file or directory.
+*   **`rm`**: Removes (deletes) a file or directory.
+*   **`chmod`**: Changes the read, write, and execute permissions of a file or directory.
+
+## 🔐 Understanding `chmod 755 file`
+*   **What it means:** The number `7` gives the **owner** read, write, and execute permissions. The first `5` gives the **group** read and execute permissions, and the second `5` gives **others** read and execute permissions. 
+*   **Why it matters for security:** Everyone can read and run the file, but only the owner can modify it. This is a standard, secure setting for executable scripts and web directories because it prevents unauthorized users from altering critical files.
+
+## 📝 Key Takeaways
+*   Almost all security tools, servers, and cloud machines run on Linux, so command line proficiency is a core requirement for cybersecurity roles.
+*   Permissions are a major security control in Linux; careless configurations like `chmod 777` allow anyone to modify and execute files, creating serious vulnerabilities.
