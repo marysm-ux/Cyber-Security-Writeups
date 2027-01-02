@@ -9,6 +9,7 @@ Welcome to my hands-on labs, walkthroughs, and foundational security notes.
 *   [What is Networking?](./What-is-Networking.md)
 *   [Intro to LAN](./Intro-to-LAN.md)
 *   [Wireshark Traffic Capture Lab](./Wireshark-Traffic-Capture.md)
+*   [Windows Fundamentals 1](./windows-basics.md)
 
 ## 📚 Concept Notes
 
